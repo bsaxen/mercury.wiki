@@ -1,6 +1,12 @@
-Gateway
+The Mercury IoT system is made of the following components:
 
-The gateway has the following functions:
+Edge Domain
 
-- Auto-register a new device
-- 
+* Gateway
+* Mapper
+* Manager
+
+Application domain
+
+* Service
+* Application
