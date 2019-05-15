@@ -6,11 +6,11 @@ The Mercury IoT system is made of the following components:
 * Manager
 * Status (ajaxManager)
 
-Mapping domain
+### _Mapping domain_
 
 * Mapper
 
-Application domain
+### _Application domain_
 
 * Service
 * Application
