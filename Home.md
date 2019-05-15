@@ -4,6 +4,7 @@ Edge Domain
 
 * Gateway
 * Manager
+* Status (ajaxManager)
 
 Mapping domain
 
