@@ -1,6 +1,6 @@
 The Mercury IoT system is made of the following components:
 
-Edge Domain
+### _Edge Domain_
 
 * Gateway
 * Manager
