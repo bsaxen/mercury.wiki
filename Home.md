@@ -8,7 +8,7 @@ The Mercury IoT system is made of the following components:
 
 ### _Mapping domain_
 
-* Mapper
+* Data Stream Composer
 
 ### _Application domain_
 
