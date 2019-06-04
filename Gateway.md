@@ -4,7 +4,9 @@
 
 ***
 
-http://iot.domain.com/gateway?id=123&no=123&do=config/meta/payload&json={}
+http://iot.domain.com/gateway?id=123&no=123&do=config&json={}
+http://iot.domain.com/gateway?id=123&no=123&do=meta&json={}
+http://iot.domain.com/gateway?id=123&no=123&do=payload&json={}
 
 **Log**
 
